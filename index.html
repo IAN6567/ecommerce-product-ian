@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | E-commerce product page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar__left">
+        <button class="navbar__menu" aria-label="Open menu">
+          <img src="images/icon-menu.svg" alt="Menu" />
+        </button>
+        <img src="images/logo.svg" alt="Sneaker Company" class="navbar__logo" />
+        <nav class="navbar__nav">
+          <ul>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="navbar__right">
+        <button class="navbar__cart" aria-label="View cart">
+          <img src="images/icon-cart.svg" alt="Cart" />
+          <span class="cart__count" hidden>0</span>
+        </button>
+        <img
+          src="images/image-avatar.png"
+          alt="User avatar"
+          class="navbar__avatar"
+        />
+      </div>
+    </header>
+    <main class="product-page">
+      <section class="product-gallery">
+        <div class="gallery__main-image">
+          <img
+            src="images/image-product-1.jpg"
+            alt="Product image"
+            id="mainProductImage"
+          />
+        </div>
+        <div class="gallery__thumbnails">
+          <img
+            src="images/image-product-1-thumbnail.jpg"
+            alt="Thumbnail 1"
+            class="thumbnail active"
+          />
+          <img
+            src="images/image-product-2-thumbnail.jpg"
+            alt="Thumbnail 2"
+            class="thumbnail"
+          />
+          <img
+            src="images/image-product-3-thumbnail.jpg"
+            alt="Thumbnail 3"
+            class="thumbnail"
+          />
+          <img
+            src="images/image-product-4-thumbnail.jpg"
+            alt="Thumbnail 4"
+            class="thumbnail"
+          />
+        </div>
+      </section>
+
+      <section class="product-details">
+        <h2 class="product__company">Sneaker Company</h2>
+        <h1 class="product__title">Fall Limited Edition Sneakers</h1>
+        <p class="product__description">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they'll withstand everything
+          the weather can offer.
+        </p>
+        <div class="product__pricing">
+          <span class="product__price">$125.00</span>
+          <span class="product__discount">50%</span>
+          <span class="product__old-price"> <h5>$250.00</h5></span>
+        </div>
+        <div class="product__cart-controls">
+          <div class="cart__quantity">
+            <button class="cart__minus" aria-label="Decrease quantity">
+              <img src="images/icon-minus.svg" alt="-" />
+            </button>
+            <span class="cart__amount">0</span>
+            <button class="cart__plus" aria-label="Increase quantity">
+              <img src="images/icon-plus.svg" alt="+" />
+            </button>
+          </div>
+          <button class="cart__add">
+            <img src="images/icon-cart.svg" alt="Cart" /> Add to cart
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div class="cart-modal" hidden>
+      <h3>Cart</h3>
+      <div class="cart-modal__content">
+        <p class="cart-modal__empty">Your cart is empty.</p>
+      </div>
+      <button class="cart-modal__checkout" hidden>Checkout</button>
+    </div>
+
+    <div class="lightbox" hidden>
+      <button class="lightbox__close" aria-label="Close lightbox">
+        <img src="images/icon-close.svg" alt="Close" />
+      </button>
+      <div class="lightbox__main-image">
+        <img src="images/image-product-1.jpg" alt="Product image" />
+      </div>
+      <div class="lightbox__thumbnails">
+        <img
+          src="images/image-product-1-thumbnail.jpg"
+          alt="Thumbnail 1"
+          class="thumbnail active"
+        />
+        <img
+          src="images/image-product-2-thumbnail.jpg"
+          alt="Thumbnail 2"
+          class="thumbnail"
+        />
+        <img
+          src="images/image-product-3-thumbnail.jpg"
+          alt="Thumbnail 3"
+          class="thumbnail"
+        />
+        <img
+          src="images/image-product-4-thumbnail.jpg"
+          alt="Thumbnail 4"
+          class="thumbnail"
+        />
+      </div>
+      <button class="lightbox__prev" aria-label="Previous image">
+        <img src="images/icon-previous.svg" alt="Previous" />
+      </button>
+      <button class="lightbox__next" aria-label="Next image">
+        <img src="images/icon-next.svg" alt="Next" />
+      </button>
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Ian</a>.
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
